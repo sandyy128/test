@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Joy Junction Toys | Home Page</title>
+    <link href="https://fonts.googleapis.com/css2?family=Mountains+of+Christmas:wght@400;700&family=Josefin+Sans:wght@300;400;600&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Fredoka+One&family=Poppins:wght@400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+
+<body>
+    <header>
+        <h1 class="logo">Joy Junction Toys</h1>
+        <nav class="nav">
+            <a href="index.html" class="nav-link">Home</a>
+            <a href="products.html" class="nav-link">Toys</a>
+            <a href="order.html" class="nav-link">Order</a>
+        </nav>
+    </header>
+
+    <main>
+        <section class="hero">
+            <img src="polar-express-image.jpg" alt="Polar Express Train" class="hero-img">
+
+            <div class="hero-content">
+                <h2>The Magic Begins Here</h2>
+                <p>All Aboard the Holiday Express</p>
+                    <a href="products.html">
+                        <button class="btn">Shop Now</button>
+                    </a>
+            </div>
+        </section>
+
+        <section class="featured">
+            <h2>Holiday Favorites</h2>
+
+            <div class="toy-row">
+                <div class="toy">
+                    <a href="toy1.html">
+                    <img src="Christmas-Wreath-Jellycat.jpg" alt="Christmas Wreath Jellycat">
+                    <p>Christmas Wreath Jellycat</p>
+                    </a>
+                </div>
+
+                <div class="toy">
+                    <a href="toy2.html">
+                    <img src="Tree-Cookie-Jellycat.jpg" alt="Tree Cookie Jellycat">
+                    <p>Tree Cookie Jellycat</p>
+                    </a>
+                </div>
+
+                <div class="toy">
+                    <a href="toy3.html">
+                    <img src="Hot-Chocolate-Jellycat.jpg" alt="Hot Chocolate Jellycat">
+                    <p>Hot Chocolate Jellycat</p>
+                    </a>
+                </div>
+
+                <div class="toy">
+                    <a href="toy4.html">
+                    <img src="Gingerbread-Jellycat.png" alt="Gingerbread Jellycat">
+                    <p>Gingerbread Jellycat</p>
+                    </a>
+                </div>
+
+                <div class="toy">
+                    <a href="toy5.html">
+                    <img src="Christmas-Tree-Jellycat.png" alt="Christmas Tree Jellycat">
+                    <p>Christmas Tree Jellycat</p>
+                    </a>
+                </div>
+
+                <div class="toy">
+                    <a href="toy6.html">
+                    <img src="Snowman-Jellycat.png" alt="Snowman Jellycat">
+                    <p>Snowman Jellycat</p>
+                    </a>
+                </div>
+            </div>
+            
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2025 Joy Junction Toys - "Full Steam Ahead for Fun!"</p>
+    </footer>
+
+</body>
+
+</html>
+
+
+<script>
+  const toys = document.querySelectorAll('.toy');
+  const observer = new IntersectionObserver(entries => {
+    entries.forEach(entry => {
+      if (entry.isIntersecting) entry.target.classList.add('visible');
+    });
+  });
+  toys.forEach(toy => observer.observe(toy));
+</script>

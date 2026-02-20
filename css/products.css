@@ -1,0 +1,71 @@
+#product1 {
+    text-align: center;
+}
+
+#product1 .pro-container {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 30px;
+    padding-top: 40px;
+}
+
+#product1 .pro {
+    max-width: 300px;      
+    margin: 0 auto;        
+    padding: 10px 15px;
+    border: 1px solid #cce7d0;
+    border-radius: 25px;
+    cursor: pointer;
+    box-shadow: 20px 20px 30px rgba(197, 94, 25, 0.2);
+    transition: 0.2s ease;
+    background-color: #fffcf2;
+}
+
+#product1 .pro img {
+    width: 100%;
+    border-radius: 20px;
+}
+
+
+.product-link {
+    text-decoration: none;
+    color: inherit;
+    display: block;
+}
+
+
+#product1 .pro:hover {
+    box-shadow: 0px 0px 15px rgba(134, 0, 0, 0.25);
+    transform: translateY(-2px);
+}
+
+.star1 {
+    color:rgb(255, 226, 131);
+}
+
+.featured1 {
+    font-size: 45px;
+    font-family:'Mountains of Christmas', cursive;
+}
+
+.featuredtitle {
+    position: absolute;
+    top: 15%;
+    width: 100%;
+    text-align: center;
+    color: white;
+}
+
+.trainimg img {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+}
+
+.desc1 {
+    font-size: 20px;
+    font-family: 'Mountains of Christmas', cursive;
+    position: absolute;
+    top:60%;
+    width:100%;
+}
